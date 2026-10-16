@@ -1,6 +1,6 @@
 from django.conf import settings
 from django.test import TestCase
-from haystack.backends.solr import SearchBackend, SearchQuery
+from haystack.backends.solr_backend import SearchBackend, SearchQuery
 from core.models import MockModel, AnotherMockModel
 
 
